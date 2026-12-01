@@ -9,7 +9,7 @@ Based on [hyu-cvlab/omnimvs-pytorch](https://github.com/hyu-cvlab/omnimvs-pytorc
 ## Installation
 
 ```bash
-git clone https://github.com/KarolPiotrRoesner/UnrealMVS.git
+git clone https://github.com/FLW-TUDO/UnrealMVS.git
 cd UnrealMVS
 python -m venv .venv
 source .venv/bin/activate
@@ -152,9 +152,40 @@ If you use UnrealMVS in your research, please cite:
   number={},
   pages={01-08},
   keywords={Modeling;Cameras;Printing;Pipelines;Training;Rendering (computer graphics);Image sensors;Calibration;Conferences;Urban areas;Synthetic Datasets;Equirectangular Images;Depth Images;Multi-View Stereo;Fisheye Cameras},
-  doi={10.1109/ETFA68377.2026.11725285}}
+  doi={10.1109/ETFA68377.2026.11725285}
 }
 ```
+
+This code builds on OmniMVS, so please also cite the original work:
+
+```bibtex
+@article{won2020end,
+  title={End-to-End Learning for Omnidirectional Stereo Matching with Uncertainty Prior},
+  author={Won, Changhee and Ryu, Jongbin and Lim, Jongwoo},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence (PAMI)},
+  year={2020}
+}
+```
+
+---
+
+## License
+
+This project is licensed under the **GNU General Public License v3.0** (see [LICENSE.txt](LICENSE.txt)).
+It is derived from [hyu-cvlab/omnimvs-pytorch](https://github.com/hyu-cvlab/omnimvs-pytorch),
+which is also licensed under GPL-3.0; copyright of the original code remains with its authors.
+
+Datasets and third-party resources have their own licenses:
+
+| Resource | License |
+|---|---|
+| [UnrealMVS datasets](https://huggingface.co/datasets/flw-tu-dortmund/UnrealMVS) | CC BY 4.0 |
+| [UnrealMVS-DataGenerator](https://github.com/FLW-TUDO/UnrealMVS-DataGenerator) | MIT |
+| [OmniMVS datasets](https://rvlab.snu.ac.kr/research/omnistereo) (Urban, OmniHouse, OmniThings) | CC BY-NC-SA 3.0 — **non-commercial use only** |
+
+The OmniMVS datasets are not distributed with this repository; `helpers/download_omnimvs.py`
+downloads them from the original source. Models trained on them are subject to the
+non-commercial terms of that license.
 
 ---
 
